@@ -1,6 +1,6 @@
-package com.erabsolute.discord.bots.internals;
+package com.aperbio.discord.bots.internals;
 
-import com.erabsolute.discord.bots.listeners.SlashCommandsListener;
+import com.aperbio.discord.bots.listeners.SlashCommandsListener;
 import java.util.ArrayList;
 import java.util.List;
 import net.dv8tion.jda.api.JDA;

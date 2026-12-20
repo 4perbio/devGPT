@@ -1,13 +1,13 @@
-package com.erabsolute.discord.bots.listeners;
+package com.aperbio.discord.bots.listeners;
 
-import static com.erabsolute.discord.bots.listeners.actions.commands.Help.help;
-import static com.erabsolute.discord.bots.listeners.actions.commands.Info.info;
-import static com.erabsolute.discord.bots.listeners.actions.commands.Ping.ping;
-import static com.erabsolute.discord.bots.listeners.actions.commands.Qrfy.generateQRCodeImage;
-import static com.erabsolute.discord.bots.listeners.actions.commands.Qrfy.qrfy;
-import static com.erabsolute.discord.bots.utils.GenericEmbeds.errorEmbed;
+import static com.aperbio.discord.bots.listeners.actions.commands.Help.help;
+import static com.aperbio.discord.bots.listeners.actions.commands.Info.info;
+import static com.aperbio.discord.bots.listeners.actions.commands.Ping.ping;
+import static com.aperbio.discord.bots.listeners.actions.commands.Qrfy.generateQRCodeImage;
+import static com.aperbio.discord.bots.listeners.actions.commands.Qrfy.qrfy;
+import static com.aperbio.discord.bots.utils.GenericEmbeds.errorEmbed;
 
-import com.erabsolute.discord.bots.utils.Constants;
+import com.aperbio.discord.bots.utils.Constants;
 import java.io.ByteArrayOutputStream;
 import java.util.ArrayList;
 import java.util.List;

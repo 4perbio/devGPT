@@ -6,13 +6,13 @@ plugins {
     id("com.github.johnrengelman.shadow") version "8.1.1"
 }
 
-group = "com.erabsolute.discord.bots"
+group = "com.aperbio.discord.bots"
 version = "2.0.0"
 val jdaVersion = "5.1.0"
 val apacheCommonsVersion = "3.17.0"
 val zxingVersion = "3.5.3"
 val googleJavaFormatVersion = "1.23.0"
-val mainClassName = "com.erabsolute.discord.bots.App"
+val mainClassName = "com.aperbio.discord.bots.App"
 
 repositories {
     mavenCentral()

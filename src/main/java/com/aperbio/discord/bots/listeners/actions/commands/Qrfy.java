@@ -1,6 +1,6 @@
-package com.erabsolute.discord.bots.listeners.actions.commands;
+package com.aperbio.discord.bots.listeners.actions.commands;
 
-import static com.erabsolute.discord.bots.utils.GenericEmbeds.getDefaultEmbed;
+import static com.aperbio.discord.bots.utils.GenericEmbeds.getDefaultEmbed;
 
 import com.google.zxing.BarcodeFormat;
 import com.google.zxing.EncodeHintType;

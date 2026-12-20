@@ -1,4 +1,4 @@
-package com.erabsolute.discord.bots.utils;
+package com.aperbio.discord.bots.utils;
 
 public class Constants {
 

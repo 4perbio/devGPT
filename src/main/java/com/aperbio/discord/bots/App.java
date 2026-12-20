@@ -1,6 +1,6 @@
-package com.erabsolute.discord.bots;
+package com.aperbio.discord.bots;
 
-import com.erabsolute.discord.bots.internals.BotEngine;
+import com.aperbio.discord.bots.internals.BotEngine;
 
 public class App {
   public static void main(String[] args) {

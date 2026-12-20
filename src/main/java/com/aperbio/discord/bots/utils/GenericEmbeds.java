@@ -1,4 +1,4 @@
-package com.erabsolute.discord.bots.utils;
+package com.aperbio.discord.bots.utils;
 
 import java.awt.*;
 import net.dv8tion.jda.api.EmbedBuilder;
@@ -11,7 +11,7 @@ public class GenericEmbeds {
     EmbedBuilder eb = new EmbedBuilder();
     eb.setColor(Color.lightGray);
     eb.setThumbnail("https://i.imgur.com/spli5GS.jpeg");
-    eb.setAuthor("erAbsolute", "https://github.com/erAbsolute");
+    eb.setAuthor("4perbio", "https://github.com/4perbio");
     eb.setFooter(
         "Solicitado por: " + user.getName() + " · " + guild.getName(), user.getAvatarUrl());
     return eb;
